@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <table width="70%">
+        <tr>
+            <th align="left"><img src="images/girl.jpg" alt="error" width="130" height="130"> </th>
+            <th align="right" >Meenakshi B</th>
+        </tr>
+    </table>
+    <hr>
+    <table width="100%">
+        <tr>
+            <th><a href="#Academics">Academics</a></th>
+
+            <th><a href="#Achivements">Achivements</a></th>
+            <th><a href="#Friends">Friends</a></th>
+            <th>
+                <form method="post" action="/server">
+                    <lable for="search"></lable>
+                    <input type="text" id="search" placeholder="Search">
+                </form>
+            </th>
+        </tr>
+    </table>
+    <hr>
+    
+    <table width="100%">
+        <tr>
+            <th><h3 id="Academics"></h3>
+            <label>HTML</label>
+            <progress value="60" max="100"></progress>
+            <br><br>
+            <label>C</label>
+            <progress value="70" max="100"></progress>
+            <br><br>
+            <label>Python</label>
+            <progress value="90" max="100"></progress>
+            <br><br>
+            <label>Java</label>
+            <progress value="75" max="100"></progress>
+            <br><br>
+            </th>
+            <th><h3 id="Achivements"></h3>
+            <ul align="justify">
+                <li>Earned the Java Fundamentals Certificate from Infosys Springboard.</li>
+                <li>Participated in the G-K-Hacks Mega Hackathon organized by the CSE Department and Google Cloud.</li>
+                <li>Participated in the Innovathon on Healthcare Innovation with a multidisciplinary team.</li>
+                <li>Serving as Chair of Club Service in the Rotaract Club of Karunya University.</li>
+            </ul>
+            </th>
+            <th><h3 id="Friends"></h3>
+                <ul algin="justify">
+                    <li>Faculty Mentors
+                    <li>Project Collaborators</li>
+                    <li>Rotaract Club Members</li>
+                    <li>Academic Peers</li>
+                </ul>
+            </th>
+            <th>
+                <iframe width="500" height="315" src="https://www.youtube.com/embed/it1rTvBcfRg?si=hOewZbnD9Wyk7Nu2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </th>
+        </tr>
+    </table>
+    <hr>
+    <div class="personalinfo">
+        <form method="POST" action="/server">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <lable for="name">User name:</lable>
+                <input type="text" id="name" placeholder="Enter the user name">*
+                <br><br>
+                <lable for="password">Password:</lable>
+                <input type="password" id="password">*
+                <br><br>
+                <lable for="reg">Reg no:</lable>
+                <input type="text" id="reg" placeholder="URK24CS0000">*
+                <br><br>
+                <lable for="age">Age:</lable>
+                <input type="number" id="age" placeholder="17-24">*
+                <br><br>
+                <lable for="gender">Gender:</lable><br>
+                <input type="radio" id="gender" name="gender">Male
+                <input type="radio" id="gender" name="gender">Female
+                <br> <br>
+                <lable for="dob">DOB:</lable>
+                <input type="date" id="dob">*
+                <br><br>
+                <lable for="color">Favorite color:</lable>
+                <input type="color" id="color">
+                <br><br>
+                <lable for="photo">Change Profile Photo:</lable>
+                <input type="file" id="photo">
+                <br><br>
+            </fieldset>
+    </div>
+    <div class="contactinfo">
+        </form>
+        <form method="post" action="/server">
+            <fieldset>
+                <legend>Contact Information</legend>
+                <lable for="add">Address:</lable>
+                <textarea id="add" name="add" rows="4" cols="40"></textarea>
+                <br><br>
+                <lable for="state">State:</lable>
+                <select>
+                    <option>Select</option>
+                    <option>Tamilnadu</option>
+                    <option>Kerala</option>
+                    <option>Andhra Pradhesh</option>
+                    <option>Karnataka</option>
+                    <option>Maharastra</option>
+                    <option>Rajasthan</option>
+                    <option>Bihar</option>
+                    <option>Bengal</option>
+                </select>
+                <br> <br>
+                <lable for="code">Zipcode:</lable>
+                <input type="text" id="code" placeholder="only 6 numbers" >*
+                <br><br>
+                <lable for="mobile">Mobile:</lable>
+                <input type="text" id="code" placeholder="+91 99999 99999" >*
+                <br><br>
+                <lable for="email">Email:</lable>
+                <input type="email" id="email" placeholder="valid email" >*
+                <br><br>
+                <lable for="weburl">URL:</lable>
+                <input type="url" id="weburl" placeholder="valid url" >*
+                <br><br>
+                <lable for="verify"></lable>
+                <input type="checkbox" id="verify[]" name="verify">I Verified
+                <br><br>
+                <button type="submit" value="Submit">Submit</button>
+            </fieldset>
+        </form>
+    </div>
+    <hr>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15669.169917879279!2d76.73364434473235!3d10.941264927481276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba866bd6c0c58db%3A0xbf68f39d1bd400ec!2sKarunya%20Nagar%2C%20Madawarayapuram%2C%20Tamil%20Nadu%20641114!5e0!3m2!1sen!2sin!4v1785079858519!5m2!1sen!2sin" width="700" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <iframe src="URK24CS1254_EX1.pdf" width="750" height="450"></iframe>
+
+
+</body>
+</html>
